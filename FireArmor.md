@@ -25,7 +25,6 @@ resistance to fire damage.
    <img src="images/fire_chestplate_crafting_recipe.png">
 </details>
 
-
 ## Fire Leggings
 
 The fire leggings are the third piece of the fire armor set. It provides the wearer with a 20%
