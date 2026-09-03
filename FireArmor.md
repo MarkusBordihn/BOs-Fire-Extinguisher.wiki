@@ -11,8 +11,8 @@ There different types of fire armor, each with its own unique properties.
 
 ![Heavy Fire Armor](images/screenshots/fire_armor_heavy.png)
 
-The heavy fire armor provides the best protection against fire damage.
-On the other hand, it is the heaviest of the fire armor types, and it will slow you down.
+The heavy fire armor provides the best protection against fire damage. On the other hand, it is the
+heaviest of the fire armor types, and it will slow you down.
 
 ### Fire Helmet
 
@@ -56,8 +56,8 @@ resistance to fire damage.
 
 ## Light Fire Armor
 
-The light fire armor provides the least protection against fire damage.
-On the other hand, it is the lightest of the fire armor types, and it will not slow you down.
+The light fire armor provides the least protection against fire damage. On the other hand, it is the
+lightest of the fire armor types, and it will not slow you down.
 
 ![Light Fire Armor](images/screenshots/fire_armor_light.png)
 

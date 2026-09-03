@@ -1,15 +1,14 @@
 # Exit Sign
 
-The exit sign is a sign that can be placed on the wall and the ceiling.
-It displays the exit sign icon to mark the location of the next exit.
+The exit sign is a sign that can be placed on the wall and the ceiling. It displays the exit sign
+icon to mark the location of the next exit.
 
 ![Exit Sign](images/screenshots/exit_signs.png)
 
 ## Crafting
 
-The exit sign offers different placement directions.
-It can be crafted in different variants like left, left down, left up, right, right down, right
-up, ...
+The exit sign offers different placement directions. It can be crafted in different variants like
+left, left down, left up, right, right down, right up, ...
 
 <details>
    <summary>Crafting Recipe</summary>

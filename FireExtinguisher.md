@@ -1,9 +1,9 @@
 # Fire Extinguisher
 
-The fire extinguisher serves as a versatile tool for extinguishing fires.
-It effectively puts out fires on the ground, the player, and even other players.
-Notably, it clears fires within a specific radius rather than just a single block.
-Additionally, it has the unique ability to freeze mobs and can be placed on the ground.
+The fire extinguisher serves as a versatile tool for extinguishing fires. It effectively puts out
+fires on the ground, the player, and even other players. Notably, it clears fires within a specific
+radius rather than just a single block. Additionally, it has the unique ability to freeze mobs and
+can be placed on the ground.
 
 ## Crafting
 
