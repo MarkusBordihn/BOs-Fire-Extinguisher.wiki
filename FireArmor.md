@@ -1,11 +1,9 @@
 # Fire Armor
 
-While the fire armor provides essential protection during your duties, it comes with a
-trade-off—wearing the complete set may impede your movements. Donning the full fire armor guarantees
-complete immunity to fire damage; however, it is crucial to note that attempting to traverse lava is
-not advised even with the full protection.
+The full set grants immunity to fire damage, but the heavy set slows you down. Lava is still
+deadly, even with the full set.
 
-There different types of fire armor, each with its own unique properties.
+There are two types of fire armor.
 
 ## Heavy Fire Armor
 

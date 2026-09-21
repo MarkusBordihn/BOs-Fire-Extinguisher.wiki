@@ -35,6 +35,5 @@ right mouse button.
 
 ## Usage
 
-Activate the fire extinguisher by targeting a block engulfed in flames (or adjacent to it) and
-pressing the right mouse button. Note that the fire extinguisher requires a targeted block for
-operation; otherwise, it won't activate.
+Target a burning block (or a block next to it) and press the right mouse button. Without a targeted
+block the fire extinguisher does not activate.

@@ -1,7 +1,5 @@
 # Welcome to the Fire Extinguisher and More Wiki!
 
-## 🧯 Explore the Details
+## 🧯 Overview
 
-Welcome to the comprehensive guide for the Fire Extinguisher and More mod!
-Dive into the details of each item and block to maximize your firefighting capabilities and enhance
-your Minecraft experience.
+Guide for the Fire Extinguisher and More mod, with a page for every item and block.
