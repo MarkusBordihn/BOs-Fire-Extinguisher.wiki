@@ -1,14 +1,12 @@
 # Fire Extinguisher
 
-The fire extinguisher serves as a versatile tool for extinguishing fires. It effectively puts out
-fires on the ground, the player, and even other players. Notably, it clears fires within a specific
-radius rather than just a single block. Additionally, it has the unique ability to freeze mobs and
-can be placed on the ground.
+The fire extinguisher puts out fires on the ground, on yourself and on other players. It clears all
+fires within a radius instead of a single block, can freeze mobs and can be placed on the ground.
 
 ## Crafting
 
-Two variants of the fire extinguisher exist: the standard fire extinguisher and the retro-themed
-fire extinguisher chrome.
+There are two variants: the standard fire extinguisher and the retro-themed copper fire
+extinguisher. Both work the same.
 
 ### Fire Extinguisher
 
@@ -19,9 +17,9 @@ fire extinguisher chrome.
    <img src="images/recipes/recipe_fire_extinguisher.png">
 </details>
 
-### Fire Extinguisher Chrome
+### Copper Fire Extinguisher
 
-![Fire Extinguisher Chrome](images/screenshots/fire_extinguisher_copper.png)
+![Copper Fire Extinguisher](images/screenshots/fire_extinguisher_copper.png)
 
 <details>
    <summary>Crafting Recipe</summary>
@@ -30,10 +28,31 @@ fire extinguisher chrome.
 
 ## Placement on the Ground
 
-The fire extinguisher offers four different placement directions. To deploy it, sneak and press the
-right mouse button.
+The fire extinguisher can be placed in four directions. To place it, sneak and press the right mouse
+button.
 
 ## Usage
 
 Target a burning block (or a block next to it) and press the right mouse button. Without a targeted
 block the fire extinguisher does not activate.
+
+Each spray uses up some durability. Between two sprays there is a short cooldown, set by
+`fireExtinguisherCooldownTicks` (default `10` ticks).
+
+## Refilling
+
+A used fire extinguisher can be refilled at the [fire hydrant](FireStation#fire-hydrant).
+
+## Soul Fire and Modded Fire
+
+![Copper Fire Extinguisher on soul fire](images/screenshots/fire_extinguisher_soul_fire.png)
+
+The fire extinguisher also puts out soul fire, campfires and soul campfires. Fire blocks from other
+mods are extinguished when they extend the vanilla fire block or are listed in the `minecraft:fire`
+block tag.
+
+Other blocks can be added in two ways:
+
+- A data pack adds them to the `fire_extinguisher:extinguishable` block tag.
+- The `extinguishableBlocks` config option lists their ids, for example
+  `extinguishableBlocks=burnt:fire_block,minecraft:magma_block`.

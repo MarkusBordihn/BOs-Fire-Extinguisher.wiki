@@ -1,6 +1,6 @@
 # Fire Alarm
 
-To protect your house from fire, there are different types of fire alarms available.
+The mod adds several fire alarm blocks.
 
 ## Fire Alarm Siren
 
@@ -38,6 +38,37 @@ fire alarm. It will act like a lever and will provide a redstone signal when it 
    <img src="images/recipes/recipe_fire_alarm_switch.png">
 </details>
 
+### Fire Alarm Call Point (EU) and Push Button (Japan)
+
+![Fire Alarm Control Panel and Call Point (EU)](images/screenshots/fire_alarm_control_panel.png)
+
+The EU call point and the Japanese push button work like the fire alarm switch and only look
+different. Once pressed, they stay active until they are pressed again or a fire alarm control panel
+in range is reset.
+
+![Japanese Push Button triggering the alarm](images/screenshots/fire_alarm_switch_jp_active.png)
+
+| Result                         | Shapeless ingredients            |
+|--------------------------------|----------------------------------|
+| Fire Alarm Call Point (EU)     | Fire Alarm Switch + Glass Pane   |
+| Fire Alarm Push Button (Japan) | Fire Alarm Switch + Stone Button |
+
+Both variants can be crafted back into a fire alarm switch.
+
+## Fire Alarm Light
+
+![Fire Alarm Light on wall, ceiling and floor](images/screenshots/fire_alarm_light.png)
+
+The fire alarm light flashes red while it is powered by redstone or triggered by a fire alarm
+control panel. It can be placed on walls, ceilings and floors, and emits a redstone signal while it
+is active.
+
+| Recipe | Key                        |
+|--------|----------------------------|
+| ` G `  | G = Red Stained Glass Pane |
+| `GRG`  | R = Redstone Lamp          |
+| ` I `  | I = Iron Ingot             |
+
 ## Smoke Detector
 
 ![Smoke Detector](images/screenshots/smoke_detector.png)
@@ -65,7 +96,7 @@ time, the smoke detector will not detect any smoke and will flash orange.
 
 ### Detecting Smoke
 
-If the smoke detector detects smoke, it will flash red, emit a piep and a redstone signal. This
+If the smoke detector detects smoke, it will flash red, beep and emit a redstone signal. This
 signal will be turned off when the smoke detector does not detect smoke anymore.
 
 ![Smoke Detector in Action](images/screenshots/smoke_detector_active.png)
@@ -88,6 +119,32 @@ It will extinguish fires in a specific radius and shows a water particle effect.
 
 ### Placing the Fire Sprinkler
 
-If you place the fire sprinkler next to a smoke detector, it will be automatic activated if the
-smoke detector detects smoke. Additionally, you can activate the fire sprinkler by any redstone
-signal from a redstone torch, a lever, a button, a pressure plate, ...
+If you place the fire sprinkler next to a smoke detector, it will be activated automatically when
+the smoke detector detects smoke. Any other redstone signal, such as a redstone torch, lever, button
+or pressure plate, also activates it.
+
+## Fire Alarm Control Panel
+
+![Alarm network triggered by an EU call point](images/screenshots/fire_alarm_network_active.png)
+
+The fire alarm control panel connects the alarm devices around it without redstone wiring. When a
+fire alarm switch, call point or smoke detector in range activates, the panel turns on all bells,
+sirens, lights and sprinklers in range. A redstone signal into the panel triggers the alarm as well.
+The panel is placed on a wall and emits a redstone signal while the alarm is active, so it can also
+drive your own redstone circuits.
+
+Right-click the active panel to reset it. This turns the alarm off and releases all pressed
+switches and call points in range.
+
+| Recipe | Key            |
+|--------|----------------|
+| `III`  | I = Iron Ingot |
+| `IGI`  | G = Glass Pane |
+| `IRI`  | R = Redstone   |
+
+### Configuration
+
+| Option                             | Default | Description                                             |
+|------------------------------------|---------|---------------------------------------------------------|
+| `fireAlarmControlPanelRadiusX/Y/Z` | 16/8/16 | Range of the panel in blocks around it.                 |
+| `fireAlarmControlPanelLatching`    | false   | Keep the alarm active until the panel is reset by hand. |

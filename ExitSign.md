@@ -26,3 +26,17 @@ left, left down, left up, right, right down, right up, ...
    <img src="images/recipes/recipe_exit_sign_right_up.png">
    <img src="images/recipes/recipe_exit_sign_right_up_flip.png">
 </details>
+
+## Emergency Exit Sign
+
+![Emergency exit signs](images/screenshots/exit_signs_plain.png)
+
+The emergency exit signs show the running figure and the door without a direction arrow. Use them
+directly above doorways, where an arrow is not needed. There is a left and a right variant.
+
+| Result                      | Shapeless ingredients        |
+|-----------------------------|------------------------------|
+| Emergency Exit Sign (left)  | Exit Sign (left) + Lime Dye  |
+| Emergency Exit Sign (right) | Exit Sign (right) + Lime Dye |
+
+Both variants can be crafted into each other.

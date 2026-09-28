@@ -34,7 +34,7 @@ resistance to fire damage.
 
 ### Fire Leggings
 
-The fire leggings are the third piece of the fire armor set. It provides the wearer with a 20%
+The fire leggings are the third piece of the fire armor set. They provide the wearer with a 20%
 resistance to fire damage.
 
 <details>
@@ -44,7 +44,7 @@ resistance to fire damage.
 
 ### Fire Boots
 
-The fire boots are the final piece of the fire armor set. It provides the wearer with a 20%
+The fire boots are the final piece of the fire armor set. They provide the wearer with a 20%
 resistance to fire damage.
 
 <details>
@@ -81,7 +81,7 @@ resistance to fire damage.
 
 ### Fire Leggings
 
-The fire leggings are the third piece of the fire armor set. It provides the wearer with a 10%
+The fire leggings are the third piece of the fire armor set. They provide the wearer with a 10%
 resistance to fire damage.
 
 <details>
@@ -91,7 +91,7 @@ resistance to fire damage.
 
 ### Fire Boots
 
-The fire boots are the final piece of the fire armor set. It provides the wearer with a 10%
+The fire boots are the final piece of the fire armor set. They provide the wearer with a 10%
 resistance to fire damage.
 
 <details>
